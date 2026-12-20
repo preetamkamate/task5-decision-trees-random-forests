@@ -1,0 +1,46 @@
+========================================
+BASELINE DECISION TREE (Unconstrained)
+========================================
+|--- color_intensity <= 3.82
+|   |--- ash <= 3.00
+|   |   |--- od280/od315_of_diluted_wines <= 3.73
+|   |   |   |--- weights: [0.00, 46.00, 0.00] class: 1
+|   |   |--- od280/od315_of_diluted_wines >  3.73
+|   |   |   |--- weights: [1.00, 0.00, 0.00] class: 0
+|   |--- ash >  3.00
+|   |   |--- weights: [1.00, 0.00, 0.00] class: 0
+|--- color_intensity >  3.82
+|   |--- flavanoids <= 1.58
+|   |   |--- alcalinity_of_ash <= 17.65
+|   |   |   |--- weights: [0.00, 1.00, 0.00] class: 1
+|   |   |--- alcalinity_of_ash >  17.65
+|   |   |   |--- weights: [0.00, 0.00, 36.00] class: 2
+|   |--- flavanoids >  1.58
+|   |   |--- proline <= 724.50
+|   |   |   |--- malic_acid <= 3.92
+|   |   |   |   |--- weights: [0.00, 6.00, 0.00] class: 1
+|   |   |   |--- malic_acid >  3.92
+|   |   |   |   |--- weights: [1.00, 0.00, 0.00] class: 0
+|   |   |--- proline >  724.50
+|   |   |   |--- weights: [41.00, 0.00, 0.00] class: 0
+
+========================================
+TUNED DECISION TREE (GridSearchCV)
+========================================
+|--- flavanoids <= 1.58
+|   |--- hue <= 0.90
+|   |   |--- weights: [0.00, 0.00, 35.00] class: 2
+|   |--- hue >  0.90
+|   |   |--- alcohol <= 13.01
+|   |   |   |--- weights: [0.00, 11.00, 0.00] class: 1
+|   |   |--- alcohol >  13.01
+|   |   |   |--- weights: [0.00, 1.00, 1.00] class: 1
+|--- flavanoids >  1.58
+|   |--- alcohol <= 12.83
+|   |   |--- weights: [0.00, 36.00, 0.00] class: 1
+|   |--- alcohol >  12.83
+|   |   |--- alcalinity_of_ash <= 21.25
+|   |   |   |--- weights: [42.00, 0.00, 0.00] class: 0
+|   |   |--- alcalinity_of_ash >  21.25
+|   |   |   |--- weights: [2.00, 5.00, 0.00] class: 1
+

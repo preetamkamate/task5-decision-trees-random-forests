@@ -1,0 +1,510 @@
+{
+  "config": {
+    "random_state": 42,
+    "test_size": 0.25,
+    "cv_splits": 5,
+    "train_samples": 133,
+    "test_samples": 45
+  },
+  "tree_properties": {
+    "baseline": {
+      "criterion": "gini",
+      "max_depth_param": null,
+      "actual_depth": 4,
+      "n_leaves": 8,
+      "node_count": 15,
+      "n_features_in": 13,
+      "min_samples_split": 2,
+      "min_samples_leaf": 1
+    },
+    "tuned": {
+      "criterion": "entropy",
+      "max_depth_param": 3,
+      "actual_depth": 3,
+      "n_leaves": 6,
+      "node_count": 11,
+      "n_features_in": 13,
+      "min_samples_split": 2,
+      "min_samples_leaf": 2
+    }
+  },
+  "recommended_max_depth_cv": 3,
+  "best_params": {
+    "decision_tree_tuned": {
+      "criterion": "entropy",
+      "max_depth": 3,
+      "min_samples_leaf": 2,
+      "min_samples_split": 2
+    },
+    "decision_tree_cv_best_f1_macro": 0.9351,
+    "random_forest_tuned": {
+      "max_depth": 3,
+      "max_features": "sqrt",
+      "min_samples_leaf": 1,
+      "min_samples_split": 2,
+      "n_estimators": 100
+    },
+    "random_forest_cv_best_f1_macro": 0.9854
+  },
+  "holdout_evaluation": {
+    "Decision Tree (Baseline)": {
+      "model_name": "Decision Tree (Baseline)",
+      "train_accuracy": 1.0,
+      "test_accuracy": 0.9555555555555556,
+      "generalization_gap": 0.0444444444444444,
+      "precision_macro": 0.9666666666666667,
+      "recall_macro": 0.9500000000000001,
+      "f1_macro": 0.9564691338541257,
+      "precision_weighted": 0.9600000000000001,
+      "recall_weighted": 0.9555555555555556,
+      "f1_weighted": 0.9558589126489386,
+      "fit_time_ms": 2.389,
+      "predict_time_ms": 0.591,
+      "confusion_matrix": [
+        [
+          14,
+          1,
+          0
+        ],
+        [
+          0,
+          18,
+          0
+        ],
+        [
+          0,
+          1,
+          11
+        ]
+      ],
+      "classification_report_text": "              precision    recall  f1-score   support\n\n     class_0     1.0000    0.9333    0.9655        15\n     class_1     0.9000    1.0000    0.9474        18\n     class_2     1.0000    0.9167    0.9565        12\n\n    accuracy                         0.9556        45\n   macro avg     0.9667    0.9500    0.9565        45\nweighted avg     0.9600    0.9556    0.9559        45\n",
+      "classification_report_dict": {
+        "class_0": {
+          "precision": 1.0,
+          "recall": 0.9333333333333333,
+          "f1-score": 0.9655172413793104,
+          "support": 15.0
+        },
+        "class_1": {
+          "precision": 0.9,
+          "recall": 1.0,
+          "f1-score": 0.9473684210526315,
+          "support": 18.0
+        },
+        "class_2": {
+          "precision": 1.0,
+          "recall": 0.9166666666666666,
+          "f1-score": 0.9565217391304348,
+          "support": 12.0
+        },
+        "accuracy": 0.9555555555555556,
+        "macro avg": {
+          "precision": 0.9666666666666667,
+          "recall": 0.9500000000000001,
+          "f1-score": 0.9564691338541257,
+          "support": 45.0
+        },
+        "weighted avg": {
+          "precision": 0.9600000000000001,
+          "recall": 0.9555555555555556,
+          "f1-score": 0.9558589126489386,
+          "support": 45.0
+        }
+      },
+      "n_test_errors": 2
+    },
+    "Decision Tree (Tuned)": {
+      "model_name": "Decision Tree (Tuned)",
+      "train_accuracy": 0.9774436090225563,
+      "test_accuracy": 0.8888888888888888,
+      "generalization_gap": 0.0885547201336675,
+      "precision_macro": 0.8944444444444444,
+      "recall_macro": 0.898148148148148,
+      "f1_macro": 0.8914141414141414,
+      "precision_weighted": 0.8955555555555554,
+      "recall_weighted": 0.8888888888888888,
+      "f1_weighted": 0.8868686868686868,
+      "fit_time_ms": 1.091,
+      "predict_time_ms": 0.536,
+      "confusion_matrix": [
+        [
+          15,
+          0,
+          0
+        ],
+        [
+          3,
+          14,
+          1
+        ],
+        [
+          0,
+          1,
+          11
+        ]
+      ],
+      "classification_report_text": "              precision    recall  f1-score   support\n\n     class_0     0.8333    1.0000    0.9091        15\n     class_1     0.9333    0.7778    0.8485        18\n     class_2     0.9167    0.9167    0.9167        12\n\n    accuracy                         0.8889        45\n   macro avg     0.8944    0.8981    0.8914        45\nweighted avg     0.8956    0.8889    0.8869        45\n",
+      "classification_report_dict": {
+        "class_0": {
+          "precision": 0.8333333333333334,
+          "recall": 1.0,
+          "f1-score": 0.9090909090909091,
+          "support": 15.0
+        },
+        "class_1": {
+          "precision": 0.9333333333333333,
+          "recall": 0.7777777777777778,
+          "f1-score": 0.8484848484848485,
+          "support": 18.0
+        },
+        "class_2": {
+          "precision": 0.9166666666666666,
+          "recall": 0.9166666666666666,
+          "f1-score": 0.9166666666666666,
+          "support": 12.0
+        },
+        "accuracy": 0.8888888888888888,
+        "macro avg": {
+          "precision": 0.8944444444444444,
+          "recall": 0.898148148148148,
+          "f1-score": 0.8914141414141414,
+          "support": 45.0
+        },
+        "weighted avg": {
+          "precision": 0.8955555555555554,
+          "recall": 0.8888888888888888,
+          "f1-score": 0.8868686868686868,
+          "support": 45.0
+        }
+      },
+      "n_test_errors": 5
+    },
+    "Random Forest (Baseline)": {
+      "model_name": "Random Forest (Baseline)",
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "generalization_gap": 0.0,
+      "precision_macro": 1.0,
+      "recall_macro": 1.0,
+      "f1_macro": 1.0,
+      "precision_weighted": 1.0,
+      "recall_weighted": 1.0,
+      "f1_weighted": 1.0,
+      "fit_time_ms": 84.419,
+      "predict_time_ms": 59.874,
+      "confusion_matrix": [
+        [
+          15,
+          0,
+          0
+        ],
+        [
+          0,
+          18,
+          0
+        ],
+        [
+          0,
+          0,
+          12
+        ]
+      ],
+      "classification_report_text": "              precision    recall  f1-score   support\n\n     class_0     1.0000    1.0000    1.0000        15\n     class_1     1.0000    1.0000    1.0000        18\n     class_2     1.0000    1.0000    1.0000        12\n\n    accuracy                         1.0000        45\n   macro avg     1.0000    1.0000    1.0000        45\nweighted avg     1.0000    1.0000    1.0000        45\n",
+      "classification_report_dict": {
+        "class_0": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 15.0
+        },
+        "class_1": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 18.0
+        },
+        "class_2": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 12.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 45.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 45.0
+        }
+      },
+      "n_test_errors": 0,
+      "oob_score": 0.9699248120300752
+    },
+    "Random Forest (Tuned)": {
+      "model_name": "Random Forest (Tuned)",
+      "train_accuracy": 1.0,
+      "test_accuracy": 0.9777777777777777,
+      "generalization_gap": 0.022222222222222254,
+      "precision_macro": 0.9791666666666666,
+      "recall_macro": 0.9814814814814815,
+      "f1_macro": 0.9797235023041475,
+      "precision_weighted": 0.9791666666666666,
+      "recall_weighted": 0.9777777777777777,
+      "f1_weighted": 0.9778187403993854,
+      "fit_time_ms": 79.102,
+      "predict_time_ms": 14.93,
+      "confusion_matrix": [
+        [
+          15,
+          0,
+          0
+        ],
+        [
+          1,
+          17,
+          0
+        ],
+        [
+          0,
+          0,
+          12
+        ]
+      ],
+      "classification_report_text": "              precision    recall  f1-score   support\n\n     class_0     0.9375    1.0000    0.9677        15\n     class_1     1.0000    0.9444    0.9714        18\n     class_2     1.0000    1.0000    1.0000        12\n\n    accuracy                         0.9778        45\n   macro avg     0.9792    0.9815    0.9797        45\nweighted avg     0.9792    0.9778    0.9778        45\n",
+      "classification_report_dict": {
+        "class_0": {
+          "precision": 0.9375,
+          "recall": 1.0,
+          "f1-score": 0.967741935483871,
+          "support": 15.0
+        },
+        "class_1": {
+          "precision": 1.0,
+          "recall": 0.9444444444444444,
+          "f1-score": 0.9714285714285714,
+          "support": 18.0
+        },
+        "class_2": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 12.0
+        },
+        "accuracy": 0.9777777777777777,
+        "macro avg": {
+          "precision": 0.9791666666666666,
+          "recall": 0.9814814814814815,
+          "f1-score": 0.9797235023041475,
+          "support": 45.0
+        },
+        "weighted avg": {
+          "precision": 0.9791666666666666,
+          "recall": 0.9777777777777777,
+          "f1-score": 0.9778187403993854,
+          "support": 45.0
+        }
+      },
+      "n_test_errors": 1,
+      "oob_score": 0.9624060150375939
+    }
+  },
+  "cv_fold_scores": {
+    "Decision Tree (Baseline)": {
+      "accuracy": [
+        0.8148,
+        0.8889,
+        0.963,
+        0.9615,
+        0.8846
+      ],
+      "precision_macro": [
+        0.8274,
+        0.9028,
+        0.9697,
+        0.9667,
+        0.8956
+      ],
+      "recall_macro": [
+        0.8177,
+        0.8956,
+        0.9583,
+        0.9667,
+        0.8804
+      ],
+      "f1_macro": [
+        0.8211,
+        0.8926,
+        0.9619,
+        0.9649,
+        0.8852
+      ]
+    },
+    "Decision Tree (Tuned)": {
+      "accuracy": [
+        0.8519,
+        0.9259,
+        1.0,
+        0.9615,
+        0.9231
+      ],
+      "precision_macro": [
+        0.8561,
+        0.928,
+        1.0,
+        0.9667,
+        0.9487
+      ],
+      "recall_macro": [
+        0.8653,
+        0.9327,
+        1.0,
+        0.9667,
+        0.9107
+      ],
+      "f1_macro": [
+        0.8583,
+        0.9279,
+        1.0,
+        0.9649,
+        0.9244
+      ]
+    },
+    "Random Forest (Baseline)": {
+      "accuracy": [
+        0.9259,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "precision_macro": [
+        0.925,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "recall_macro": [
+        0.9394,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "f1_macro": [
+        0.9269,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "Random Forest (Tuned)": {
+      "accuracy": [
+        0.9259,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "precision_macro": [
+        0.925,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "recall_macro": [
+        0.9394,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "f1_macro": [
+        0.9269,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "top_5_features_rf_mdi": [
+    {
+      "feature": "flavanoids",
+      "rf_mdi_importance": 0.17688977445337947
+    },
+    {
+      "feature": "color_intensity",
+      "rf_mdi_importance": 0.17386387558449798
+    },
+    {
+      "feature": "alcohol",
+      "rf_mdi_importance": 0.1532156683194776
+    },
+    {
+      "feature": "proline",
+      "rf_mdi_importance": 0.12609062980768113
+    },
+    {
+      "feature": "hue",
+      "rf_mdi_importance": 0.10718928064519931
+    }
+  ],
+  "top_5_features_dt_mdi": [
+    {
+      "feature": "flavanoids",
+      "dt_mdi_importance": 0.42203644939632573
+    },
+    {
+      "feature": "alcohol",
+      "dt_mdi_importance": 0.3229244487089655
+    },
+    {
+      "feature": "hue",
+      "dt_mdi_importance": 0.16893918478426342
+    },
+    {
+      "feature": "alcalinity_of_ash",
+      "dt_mdi_importance": 0.08609991711044539
+    },
+    {
+      "feature": "color_intensity",
+      "dt_mdi_importance": 0.0
+    }
+  ],
+  "top_5_features_rf_perm": [
+    {
+      "feature": "alcohol",
+      "rf_perm_mean": 0.07407407407407406,
+      "rf_perm_std": 0.03863231054934905
+    },
+    {
+      "feature": "proline",
+      "rf_perm_mean": 0.03925925925925921,
+      "rf_perm_std": 0.02122451671391766
+    },
+    {
+      "feature": "color_intensity",
+      "rf_perm_mean": 0.03777777777777773,
+      "rf_perm_std": 0.024444444444444453
+    },
+    {
+      "feature": "flavanoids",
+      "rf_perm_mean": 0.03333333333333329,
+      "rf_perm_std": 0.02484519974999767
+    },
+    {
+      "feature": "hue",
+      "rf_perm_mean": 0.010370370370370334,
+      "rf_perm_std": 0.011086392257107934
+    }
+  ]
+}

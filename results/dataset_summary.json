@@ -1,0 +1,210 @@
+{
+  "dataset_name": "UCI Wine Recognition Dataset (sklearn.datasets.load_wine)",
+  "n_samples": 178,
+  "n_features": 13,
+  "n_classes": 3,
+  "feature_names": [
+    "alcohol",
+    "malic_acid",
+    "ash",
+    "alcalinity_of_ash",
+    "magnesium",
+    "total_phenols",
+    "flavanoids",
+    "nonflavanoid_phenols",
+    "proanthocyanins",
+    "color_intensity",
+    "hue",
+    "od280/od315_of_diluted_wines",
+    "proline"
+  ],
+  "target_names": [
+    "class_0",
+    "class_1",
+    "class_2"
+  ],
+  "missing_values_total": 0,
+  "missing_values_per_feature": {
+    "alcohol": 0,
+    "malic_acid": 0,
+    "ash": 0,
+    "alcalinity_of_ash": 0,
+    "magnesium": 0,
+    "total_phenols": 0,
+    "flavanoids": 0,
+    "nonflavanoid_phenols": 0,
+    "proanthocyanins": 0,
+    "color_intensity": 0,
+    "hue": 0,
+    "od280/od315_of_diluted_wines": 0,
+    "proline": 0
+  },
+  "duplicate_rows": 0,
+  "class_distribution": [
+    {
+      "class_id": 0,
+      "class_name": "class_0",
+      "count": 59,
+      "percentage": 33.15
+    },
+    {
+      "class_id": 1,
+      "class_name": "class_1",
+      "count": 71,
+      "percentage": 39.89
+    },
+    {
+      "class_id": 2,
+      "class_name": "class_2",
+      "count": 48,
+      "percentage": 26.97
+    }
+  ],
+  "feature_dtypes": {
+    "alcohol": "float64",
+    "malic_acid": "float64",
+    "ash": "float64",
+    "alcalinity_of_ash": "float64",
+    "magnesium": "float64",
+    "total_phenols": "float64",
+    "flavanoids": "float64",
+    "nonflavanoid_phenols": "float64",
+    "proanthocyanins": "float64",
+    "color_intensity": "float64",
+    "hue": "float64",
+    "od280/od315_of_diluted_wines": "float64",
+    "proline": "float64"
+  },
+  "numeric_summary": {
+    "alcohol": {
+      "count": 178.0,
+      "mean": 13.001,
+      "std": 0.812,
+      "min": 11.03,
+      "25%": 12.362,
+      "50%": 13.05,
+      "75%": 13.678,
+      "max": 14.83
+    },
+    "malic_acid": {
+      "count": 178.0,
+      "mean": 2.336,
+      "std": 1.117,
+      "min": 0.74,
+      "25%": 1.602,
+      "50%": 1.865,
+      "75%": 3.082,
+      "max": 5.8
+    },
+    "ash": {
+      "count": 178.0,
+      "mean": 2.367,
+      "std": 0.274,
+      "min": 1.36,
+      "25%": 2.21,
+      "50%": 2.36,
+      "75%": 2.558,
+      "max": 3.23
+    },
+    "alcalinity_of_ash": {
+      "count": 178.0,
+      "mean": 19.495,
+      "std": 3.34,
+      "min": 10.6,
+      "25%": 17.2,
+      "50%": 19.5,
+      "75%": 21.5,
+      "max": 30.0
+    },
+    "magnesium": {
+      "count": 178.0,
+      "mean": 99.742,
+      "std": 14.282,
+      "min": 70.0,
+      "25%": 88.0,
+      "50%": 98.0,
+      "75%": 107.0,
+      "max": 162.0
+    },
+    "total_phenols": {
+      "count": 178.0,
+      "mean": 2.295,
+      "std": 0.626,
+      "min": 0.98,
+      "25%": 1.742,
+      "50%": 2.355,
+      "75%": 2.8,
+      "max": 3.88
+    },
+    "flavanoids": {
+      "count": 178.0,
+      "mean": 2.029,
+      "std": 0.999,
+      "min": 0.34,
+      "25%": 1.205,
+      "50%": 2.135,
+      "75%": 2.875,
+      "max": 5.08
+    },
+    "nonflavanoid_phenols": {
+      "count": 178.0,
+      "mean": 0.362,
+      "std": 0.124,
+      "min": 0.13,
+      "25%": 0.27,
+      "50%": 0.34,
+      "75%": 0.438,
+      "max": 0.66
+    },
+    "proanthocyanins": {
+      "count": 178.0,
+      "mean": 1.591,
+      "std": 0.572,
+      "min": 0.41,
+      "25%": 1.25,
+      "50%": 1.555,
+      "75%": 1.95,
+      "max": 3.58
+    },
+    "color_intensity": {
+      "count": 178.0,
+      "mean": 5.058,
+      "std": 2.318,
+      "min": 1.28,
+      "25%": 3.22,
+      "50%": 4.69,
+      "75%": 6.2,
+      "max": 13.0
+    },
+    "hue": {
+      "count": 178.0,
+      "mean": 0.957,
+      "std": 0.229,
+      "min": 0.48,
+      "25%": 0.782,
+      "50%": 0.965,
+      "75%": 1.12,
+      "max": 1.71
+    },
+    "od280/od315_of_diluted_wines": {
+      "count": 178.0,
+      "mean": 2.612,
+      "std": 0.71,
+      "min": 1.27,
+      "25%": 1.938,
+      "50%": 2.78,
+      "75%": 3.17,
+      "max": 4.0
+    },
+    "proline": {
+      "count": 178.0,
+      "mean": 746.893,
+      "std": 314.907,
+      "min": 278.0,
+      "25%": 500.5,
+      "50%": 673.5,
+      "75%": 985.0,
+      "max": 1680.0
+    }
+  }
+}

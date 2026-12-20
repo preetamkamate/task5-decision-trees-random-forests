@@ -1,0 +1,33 @@
+digraph Tree {
+node [shape=box, style="filled, rounded", color="black", fontname="helvetica"] ;
+edge [fontname="helvetica"] ;
+0 [label=<color_intensity &le; 3.82<br/>gini = 0.658<br/>samples = 133<br/>value = [44, 53, 36]<br/>class = class_1>, fillcolor="#ebfcf2"] ;
+1 [label=<ash &le; 3.0<br/>gini = 0.08<br/>samples = 48<br/>value = [2, 46, 0]<br/>class = class_1>, fillcolor="#42e686"] ;
+0 -> 1 [labeldistance=2.5, labelangle=45, headlabel="True"] ;
+2 [label=<od280/od315_of_diluted_wines &le; 3.73<br/>gini = 0.042<br/>samples = 47<br/>value = [1, 46, 0]<br/>class = class_1>, fillcolor="#3de684"] ;
+1 -> 2 ;
+3 [label=<gini = 0.0<br/>samples = 46<br/>value = [0, 46, 0]<br/>class = class_1>, fillcolor="#39e581"] ;
+2 -> 3 ;
+4 [label=<gini = 0.0<br/>samples = 1<br/>value = [1, 0, 0]<br/>class = class_0>, fillcolor="#e58139"] ;
+2 -> 4 ;
+5 [label=<gini = 0.0<br/>samples = 1<br/>value = [1, 0, 0]<br/>class = class_0>, fillcolor="#e58139"] ;
+1 -> 5 ;
+6 [label=<flavanoids &le; 1.58<br/>gini = 0.57<br/>samples = 85<br/>value = [42, 7, 36]<br/>class = class_0>, fillcolor="#fcf0e7"] ;
+0 -> 6 [labeldistance=2.5, labelangle=-45, headlabel="False"] ;
+7 [label=<alcalinity_of_ash &le; 17.65<br/>gini = 0.053<br/>samples = 37<br/>value = [0, 1, 36]<br/>class = class_2>, fillcolor="#843ee6"] ;
+6 -> 7 ;
+8 [label=<gini = 0.0<br/>samples = 1<br/>value = [0, 1, 0]<br/>class = class_1>, fillcolor="#39e581"] ;
+7 -> 8 ;
+9 [label=<gini = 0.0<br/>samples = 36<br/>value = [0, 0, 36]<br/>class = class_2>, fillcolor="#8139e5"] ;
+7 -> 9 ;
+10 [label=<proline &le; 724.5<br/>gini = 0.219<br/>samples = 48<br/>value = [42, 6, 0]<br/>class = class_0>, fillcolor="#e99355"] ;
+6 -> 10 ;
+11 [label=<malic_acid &le; 3.92<br/>gini = 0.245<br/>samples = 7<br/>value = [1, 6, 0]<br/>class = class_1>, fillcolor="#5ae996"] ;
+10 -> 11 ;
+12 [label=<gini = 0.0<br/>samples = 6<br/>value = [0, 6, 0]<br/>class = class_1>, fillcolor="#39e581"] ;
+11 -> 12 ;
+13 [label=<gini = 0.0<br/>samples = 1<br/>value = [1, 0, 0]<br/>class = class_0>, fillcolor="#e58139"] ;
+11 -> 13 ;
+14 [label=<gini = 0.0<br/>samples = 41<br/>value = [41, 0, 0]<br/>class = class_0>, fillcolor="#e58139"] ;
+10 -> 14 ;
+}
